@@ -1,6 +1,0 @@
-PORT=3000
-JWT_SECRET=drape_co_super_secret_jwt_key_2025
-JWT_EXPIRES_IN=7d
-ADMIN_EMAIL=admin@drapeandco.com
-ADMIN_PASSWORD=Admin@1234
-DB_PATH=./drape.db
